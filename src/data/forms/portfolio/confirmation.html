@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message confirmation - Noam Roger</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #0a0e17;
+            color: #f9fafb;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            padding: 40px 30px;
+            border-radius: 12px 12px 0 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 16px;
+        }
+
+        .content {
+            background-color: #111827;
+            padding: 40px 30px;
+            border: 1px solid #374151;
+            border-top: none;
+            border-radius: 0 0 12px 12px;
+        }
+
+        .greeting {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #f9fafb;
+        }
+
+        .message {
+            color: #9ca3af;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .message p {
+            margin-bottom: 15px;
+        }
+
+        .details-box {
+            background-color: #1f2937;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .details-box h3 {
+            color: #3b82f6;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .detail-row {
+            display: flex;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .detail-label {
+            font-weight: 600;
+            color: #9ca3af;
+            min-width: 80px;
+        }
+
+        .detail-value {
+            color: #f9fafb;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 25px 0;
+            transition: all 0.2s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #6b7280;
+            font-size: 12px;
+            padding-top: 20px;
+            border-top: 1px solid #374151;
+        }
+
+        .footer a {
+            color: #3b82f6;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #60a5fa;
+        }
+
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-link {
+            color: #9ca3af;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s ease;
+        }
+
+        .social-link:hover {
+            color: #3b82f6;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .container {
+                padding: 20px 10px;
+            }
+
+            .header, .content {
+                padding: 25px 20px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .detail-row {
+                flex-direction: column;
+            }
+
+            .detail-label {
+                margin-bottom: 5px;
+            }
+
+            .cta-button {
+                display: block;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background-color:#0a0e17; color:#f9fafb; margin:0; padding:0; line-height:1.6;">
+    <div class="container" style="max-width:600px; margin:0 auto; padding:40px 20px;">
+        <div class="header" style="background:linear-gradient(135deg, #3b82f6, #2563eb); padding:40px 30px; border-radius:12px 12px 0 0; text-align:center;">
+            <h1 style="margin:0; font-size:28px; font-weight:700; color:#ffffff;">Message received!</h1>
+            <p style="margin:10px 0 0 0; color:#ffffff; font-size:16px;">Thank you for contacting me</p>
+        </div>
+
+        <div class="content" style="background-color:#111827; padding:40px 30px; border:1px solid #374151; border-top:none; border-radius:0 0 12px 12px;">
+            <p class="greeting" style="font-size:18px; margin-bottom:20px; color:#f9fafb;">Hello {{name}},</p>
+
+            <div class="message" style="color:#9ca3af; margin-bottom:25px; line-height:1.8;">
+                <p style="margin-bottom:15px;">
+                    I confirm the successful receipt of your message regarding
+                    <strong>"{{subject}}"</strong>.
+                </p>
+                <p style="margin-bottom:15px;">
+                    I have received your request and will respond to you as soon as possible.
+                </p>
+            </div>
+
+            <div class="details-box" style="background-color:#1f2937; padding:20px; border-radius:8px; margin:25px 0; border-left:4px solid #3b82f6;">
+                <h3 style="color:#3b82f6; margin-top:0; margin-bottom:15px; font-size:16px;">Message Summary</h3>
+                <div class="detail-row" style="display:flex; margin-bottom:10px; font-size:14px;">
+                    <span class="detail-label" style="font-weight:600; color:#9ca3af; min-width:80px;">Name :</span>
+                    <span class="detail-value" style="color:#f9fafb;">{{name}}</span>
+                </div>
+                <div class="detail-row" style="display:flex; margin-bottom:10px; font-size:14px;">
+                    <span class="detail-label" style="font-weight:600; color:#9ca3af; min-width:80px;">Email :</span>
+                    <span class="detail-value" style="color:#f9fafb;">{{email}}</span>
+                </div>
+                <div class="detail-row" style="display:flex; margin-bottom:10px; font-size:14px;">
+                    <span class="detail-label" style="font-weight:600; color:#9ca3af; min-width:80px;">Subject :</span>
+                    <span class="detail-value" style="color:#f9fafb;">{{subject}}</span>
+                </div>
+                <div class="detail-row" style="display:flex; margin-bottom:10px; font-size:14px;">
+                    <span class="detail-label" style="font-weight:600; color:#9ca3af; min-width:80px;">Message :</span>
+                    <span class="detail-value" style="color:#f9fafb;">{{message}}</span>
+                </div>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="https://noamroger.fr" class="cta-button" style="display:inline-block; background:linear-gradient(135deg, #3b82f6, #2563eb); color:#ffffff !important; padding:12px 30px; border-radius:8px; text-decoration:none; font-weight:600; margin:25px 0; transition:all 0.2s ease; mso-padding-alt:0;">Visit my portfolio</a>
+            </div>
+
+            <div class="footer" style="text-align:center; margin-top:30px; color:#6b7280; font-size:12px; padding-top:20px; border-top:1px solid #374151;">
+                <p style="margin:0 0 10px 0;">This email was automatically sent following your message via the contact form.</p>
+                <p style="margin:0;">If you did not send this message, you can ignore this email.</p>
+
+                <div class="social-links" style="margin-top:20px; text-align:center; font-size:0;">
+                    <a href="mailto:contact@noamroger.fr" class="social-link" style="color:#9ca3af; text-decoration:none; font-size:14px; display:inline-block; margin:0 10px;">Email</a>
+                    <a href="https://github.com/noam120606" class="social-link" style="color:#9ca3af; text-decoration:none; font-size:14px; display:inline-block; margin:0 10px;">GitHub</a>
+                    <a href="https://linkedin.com/in/noamroger" class="social-link" style="color:#9ca3af; text-decoration:none; font-size:14px; display:inline-block; margin:0 10px;">LinkedIn</a>
+                </div>
+
+                <p style="margin-top:20px; margin-bottom:0;">
+                    © 2026 Noam Roger - All rights reserved
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

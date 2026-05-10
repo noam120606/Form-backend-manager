@@ -1,0 +1,38 @@
+{
+    "id": "portfolio",
+    "name": "Portfolio Form",
+    "description": "Contact form in my portfolio website",
+    "email": {
+        "confirm": {
+            "enabled": true,
+            "from": "\"Noam Roger\" <no-reply@noamroger.fr>",
+            "subject": "Your message has been received",
+            "html": "confirmation.html"
+        },
+        "notif": {
+            "enabled": true,
+            "to": "contact@noamroger.fr",
+            "from": "\"Portfolio\" <form@noamroger.fr>",
+            "subject": "New message from portfolio form",
+            "html": "notification.html"
+        }
+    },
+    "fields": [
+        {
+            "name": "name",
+            "required": true
+        },
+        {
+            "name": "email",
+            "required": true
+        },
+        {
+            "name": "subject",
+            "required": true
+        },
+        {
+            "name": "message",
+            "required": true
+        }
+    ]
+}
